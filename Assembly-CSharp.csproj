@@ -73,6 +73,7 @@
     <Compile Include="Assets/Scripts/Pieces/Rook.cs" />
     <Compile Include="Assets/Scripts/Pieces/Queen.cs" />
     <Compile Include="Assets/Scripts/MoveSelector.cs" />
+    <Compile Include="Assets/Scripts/MinimaxAi.cs" />
     <Compile Include="Assets/Scripts/TileSelector.cs" />
     <Compile Include="Assets/Scripts/Pieces/Bishop.cs" />
     <Compile Include="Assets/Scripts/Pieces/Piece.cs" />

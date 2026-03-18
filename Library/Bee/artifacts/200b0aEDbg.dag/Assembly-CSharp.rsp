@@ -369,6 +369,7 @@
 "Assets/Scripts/Board.cs"
 "Assets/Scripts/GameManager.cs"
 "Assets/Scripts/Geometry.cs"
+"Assets/Scripts/MinimaxAi.cs"
 "Assets/Scripts/MoveSelector.cs"
 "Assets/Scripts/Pieces/Bishop.cs"
 "Assets/Scripts/Pieces/King.cs"
